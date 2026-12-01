@@ -23,5 +23,9 @@
 
 [![inertiajs/inertia-laravel](https://img.shields.io/badge/inertiajs%2Finertia--laravel-9553E9?style=for-the-badge&logo=inertia&logoColor=white)](https://github.com/inertiajs/inertia-laravel)
 
+[![filamentphp/filament](https://img.shields.io/badge/filamentphp%2Ffilament-FDAE4B?style=for-the-badge&logoColor=white)](https://github.com/filamentphp/filament)
+
+[![makushingu/harness-maxxing](https://img.shields.io/badge/makushingu%2Fharness--maxxing-111827?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/makushingu/harness-maxxing)
+
 ---
 [![](https://visitcount.itsvg.in/api?id=anthony14FR&icon=0&color=0)](https://visitcount.itsvg.in)
